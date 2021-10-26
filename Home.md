@@ -2,6 +2,14 @@
 
 This wiki contains useful information regarding the ZapPi Linux kernel.
 
+**Contents:**
+1. **[Features](https://github.com/notcarbide/linux/wiki#features)**
+2. **[Install](https://github.com/notcarbide/linux/wiki#install)**
+3. **[Download](https://github.com/notcarbide/linux/wiki#download)**
+
+***
+
+
 ## Features
 * Linux 5.10.y 32-bit kernel (until 64-bit RasPiOS release)
 * Based on Raspberry Pi release tags for stability
