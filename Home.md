@@ -40,7 +40,7 @@ sudo cp /boot/kernel7l.img /boot/kernel7l-bck.img
 
 **Unzip the package** into a directory:
 ```
-unzip zappi[2_3|4]-kernel-202X-XX-XX.zip -d out
+unzip zappi*-kernel-202X-XX-XX.zip -d out
 ```
 
 **Run the install script** within the extracted directory:
@@ -54,3 +54,10 @@ The **backup kernel** can be booted by adding, for example, the following to /bo
 kernel=kernel7l-bck.img
 ```
 Use whichever `*-bck.img` name referenced above.
+
+## Download
+Currently builds are served through Jenkins. (Sorted by level of support.)
+
+RPi4:
+* [Latest build](https://jenkins.zap.ooo/job/pi4-kernel/lastSuccessfulBuild/artifact/out/)
+* [Last 50 builds](https://jenkins.zap.ooo/job/pi4-kernel/)
