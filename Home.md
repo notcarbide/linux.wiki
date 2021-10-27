@@ -2,6 +2,8 @@
 
 This wiki contains useful information regarding the ZapPi Linux kernel.
 
+***
+
 **Contents:**
 1. **[Features](https://github.com/notcarbide/linux/wiki#features)**
 2. **[Install](https://github.com/notcarbide/linux/wiki#install)**
