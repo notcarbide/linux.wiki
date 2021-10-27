@@ -35,15 +35,15 @@ Zap Kernel is intended to be a "drag-and-drop" replacement for Raspberry Pi OS.
 
 **Backup your kernel:**
 
-RPi0/1:
+* RPi0/1:
 ```
 sudo cp /boot/kernel.img /boot/kernel-bck.img
 ```
-RPi2/3:
+* RPi2/3:
 ```
 sudo cp /boot/kernel7.img /boot/kernel7-bck.img
 ```
-RPi4:
+* RPi4:
 ```
 sudo cp /boot/kernel7l.img /boot/kernel7l-bck.img
 ```
