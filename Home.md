@@ -14,20 +14,20 @@ This wiki contains useful information regarding the ZapPi Linux kernel.
 
 ## Features
 * Linux 5.10.y 32-bit kernel (until 64-bit RasPiOS release)
-* Based on Raspberry Pi release tags for stability
-* 300Hz timer frequency
-* Link Time Optimization
-* Compiled using Clang "Nightlies" (-O3)
-* Compiler optimizations (-mtune to cpu, -ffp-model=fast)
+* Based on Raspberry Pi [release tags](https://github.com/raspberrypi/linux/tags) for stability
+* [300Hz](https://lwn.net/Articles/208411/) timer frequency
+* [Link Time Optimization](https://llvm.org/docs/LinkTimeOptimization.html)
+* Compiled using [Clang "Nightlies"](https://apt.llvm.org/)
+* Compiler optimizations (-O3, -mtune to cpu, -ffp-model=fast)
 * Disabled debugging options to help performance
-* Multigenerational LRU (Disabled/Untested on ARMv6)
+* [Multigenerational LRU](https://lwn.net/Articles/856931/) (Disabled/Untested on ARMv6)
 * Rockchip Linux boot time optimizations
-* BBRv2 TCP congestion control
+* [BBRv2 TCP congestion control](https://github.com/google/bbr)
 * Mainline scheduler backports
 * Rockchip Linux scheduler performance patch
 * Scheduler task-based CPUFreq boosting (no-op on ARMv6)
 * Misc enhancements from Android, Tizen, Linux
-* Tons of inspiration (+patches) from Zen Kernel
+* Tons of inspiration (+patches) from [Zen Kernel](https://github.com/zen-kernel/zen-kernel)
 * [Full list of changes compared to upstream RPi](https://gist.github.com/notcarbide/46046c88ea676e1630a8bed4f42719e6)
 
 ## Install
