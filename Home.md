@@ -1,4 +1,4 @@
-# ZapPi Kernel Wiki
+# Zap Kernel Wiki
 
 This wiki contains useful information regarding the ZapPi Linux kernel.
 
